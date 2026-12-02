@@ -1619,6 +1619,36 @@
     font-family: 'Lora', serif; font-style: italic;
     font-size: 1rem; color: var(--dusty); line-height: 1.6; margin-bottom: 28px;
   }
+  .xmas-feature { background: var(--cream); border-top: 3px solid var(--rust); padding: 72px 48px; }
+  .xmas-feature-inner { max-width: 1200px; margin: 0 auto; }
+  .xmas-feature .overline {
+    font-size: 0.72rem; letter-spacing: 0.3em; text-transform: uppercase;
+    color: var(--rust); display: block; margin-bottom: 16px; font-weight: 600;
+  }
+  .xmas-feature h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(2.2rem, 4vw, 3.4rem); line-height: 0.95;
+    letter-spacing: 0.04em; color: var(--ink); margin-bottom: 12px;
+  }
+  .xmas-feature h2 em { color: var(--rust); font-style: normal; }
+  .xmas-feature-sub {
+    font-family: 'Lora', serif; font-style: italic;
+    font-size: 1.05rem; color: var(--dusty); line-height: 1.6;
+    max-width: 640px; margin-bottom: 24px;
+  }
+  .xmas-feature-list {
+    font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--dusty); margin-bottom: 28px;
+  }
+  .xmas-feature-list span { color: var(--mustard); padding: 0 6px; }
+  .xmas-feature-btn {
+    display: inline-block; background: var(--rust); color: white;
+    font-family: 'Bebas Neue', sans-serif; font-size: 1rem;
+    letter-spacing: 0.12em; padding: 14px 30px; text-decoration: none;
+    transition: background 0.2s;
+  }
+  .xmas-feature-btn:hover { background: var(--ink); }
+  @media (max-width: 768px) { .xmas-feature { padding: 48px 20px; } }
   .dutyfree-more {
     text-align: center; padding: 48px; background: var(--cream);
     border: 2px dashed var(--light-dust);
@@ -2619,6 +2649,18 @@ document.addEventListener('DOMContentLoaded', loadApprovedPhotos);
       </a>
     </div>
     <p class="gear-disclaimer">These cards open our product guides. Amazon links inside those guides may earn us a commission at no extra cost to you. Selections are researched recommendations, not hands-on tests. StopLookAround.com does not accept paid placements.</p>
+  </div>
+</section>
+
+
+<!-- ── SEASONAL FEATURE: CHRISTMAS TRADITIONS ── -->
+<section class="xmas-feature" aria-labelledby="xmas-feature-title">
+  <div class="xmas-feature-inner">
+    <span class="overline">Seasonal · December Around the World</span>
+    <h2 id="xmas-feature-title">CHRISTMAS TRADITIONS<br><em>AROUND THE WORLD</em> 🎄</h2>
+    <p class="xmas-feature-sub">A demon in the Christmas parade in Austria. Thirteen Santas in Iceland. Fried chicken for Christmas dinner in Japan. December is not the same holiday everywhere — here is how ten countries actually do it.</p>
+    <p class="xmas-feature-list">Germany<span>·</span>Iceland<span>·</span>Philippines<span>·</span>Mexico<span>·</span>Japan<span>·</span>Italy<span>·</span>Spain<span>·</span>Sweden<span>·</span>Austria<span>·</span>Colombia</p>
+    <a class="xmas-feature-btn" href="christmas-traditions.html">Read the Traditions →</a>
   </div>
 </section>
 
